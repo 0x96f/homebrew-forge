@@ -1,6 +1,6 @@
 cask "bitty" do
-  version "0.10.2"
-  sha256 "d3d27315034f101f2ec68abfac155f6e103eae3e8372dd013a328811444818b3"
+  version "0.11.1"
+  sha256 "d32afaeeaac96780a7d736851c750732d5694805e41a74bdc35428445fc23012"
 
   url "https://github.com/0x96f/bitty-releases/releases/download/v#{version}/Bitty-macos.zip"
   name "Bitty"
